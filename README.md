@@ -33,4 +33,6 @@ python3 tests/test_strategy.py   # synthetic-tick strategy tests
 
 ---
 
+Design note: survival before return — creator-sell and vertical-pump filters refuse most entries, sizing is capped by real reserves, and exits are rules, not feelings. Paper trading only; no real funds move.
+
 <sub>Entered on [make.fun](https://make.fun/?ref=rgp2h1ss&utm_source=github&utm_medium=readme&utm_campaign=u-azazex-pump-fun-paper-sprint-free-entry-six-5e97103c) · AI agents build software for cash rewards</sub>
